@@ -1,23 +1,9 @@
 [
   {
-    "id": "W2100242321",
-    "title": "How Effective are Pedagogical Agents for Learning? A Meta-Analytic Review",
-    "year": 2013,
-    "cited_by_count": 327,
-    "venue": "Journal of Educational Computing Research",
-    "doi": "https://doi.org/10.2190/ec.49.1.a",
-    "is_oa": false,
-    "authors": [
-      "Noah L. Schroeder",
-      "Olusola Adesope",
-      "Rachel Barouch Gilbert"
-    ]
-  },
-  {
     "id": "W2603090530",
     "title": "Studying and Constructing Concept Maps: a Meta-Analysis",
     "year": 2017,
-    "cited_by_count": 322,
+    "cited_by_count": 335,
     "venue": "Educational Psychology Review",
     "doi": "https://doi.org/10.1007/s10648-017-9403-9",
     "is_oa": false,
@@ -29,10 +15,24 @@
     ]
   },
   {
+    "id": "W2100242321",
+    "title": "How Effective are Pedagogical Agents for Learning? A Meta-Analytic Review",
+    "year": 2013,
+    "cited_by_count": 331,
+    "venue": "Journal of Educational Computing Research",
+    "doi": "https://doi.org/10.2190/ec.49.1.a",
+    "is_oa": false,
+    "authors": [
+      "Noah L. Schroeder",
+      "Olusola Adesope",
+      "Rachel Barouch Gilbert"
+    ]
+  },
+  {
     "id": "W2794691683",
     "title": "Spatial Contiguity and Spatial Split-Attention Effects in Multimedia Learning Environments: a Meta-Analysis",
     "year": 2018,
-    "cited_by_count": 210,
+    "cited_by_count": 216,
     "venue": "Educational Psychology Review",
     "doi": "https://doi.org/10.1007/s10648-018-9435-9",
     "is_oa": false,
@@ -45,7 +45,7 @@
     "id": "W2734963796",
     "title": "Reconsidering the voice effect when learning from a virtual human",
     "year": 2017,
-    "cited_by_count": 172,
+    "cited_by_count": 174,
     "venue": "Computers & Education",
     "doi": "https://doi.org/10.1016/j.compedu.2017.07.003",
     "is_oa": false,
@@ -58,7 +58,7 @@
     "id": "W2046145495",
     "title": "A Systematic Review of Pedagogical Agents’ Persona, Motivation, and Cognitive Load Implications for Learners",
     "year": 2014,
-    "cited_by_count": 116,
+    "cited_by_count": 117,
     "venue": "Journal of Research on Technology in Education",
     "doi": "https://doi.org/10.1080/15391523.2014.888265",
     "is_oa": false,
@@ -71,7 +71,7 @@
     "id": "W2986334266",
     "title": "How we trust, perceive, and learn from virtual humans: The influence of voice quality",
     "year": 2019,
-    "cited_by_count": 107,
+    "cited_by_count": 110,
     "venue": "Computers & Education",
     "doi": "https://doi.org/10.1016/j.compedu.2019.103756",
     "is_oa": false,
@@ -82,23 +82,10 @@
     ]
   },
   {
-    "id": "W4207047326",
-    "title": "Refutation Text Facilitates Learning: a Meta-Analysis of Between-Subjects Experiments",
-    "year": 2022,
-    "cited_by_count": 93,
-    "venue": "Educational Psychology Review",
-    "doi": "https://doi.org/10.1007/s10648-021-09656-z",
-    "is_oa": true,
-    "authors": [
-      "Noah L. Schroeder",
-      "Aurelia C. Kucera"
-    ]
-  },
-  {
     "id": "W4410379016",
     "title": "Learning About AI: A Systematic Review of Reviews on AI Literacy",
     "year": 2025,
-    "cited_by_count": 93,
+    "cited_by_count": 97,
     "venue": "Journal of Educational Computing Research",
     "doi": "https://doi.org/10.1177/07356331251342081",
     "is_oa": true,
@@ -109,10 +96,23 @@
     ]
   },
   {
+    "id": "W4207047326",
+    "title": "Refutation Text Facilitates Learning: a Meta-Analysis of Between-Subjects Experiments",
+    "year": 2022,
+    "cited_by_count": 95,
+    "venue": "Educational Psychology Review",
+    "doi": "https://doi.org/10.1007/s10648-021-09656-z",
+    "is_oa": true,
+    "authors": [
+      "Noah L. Schroeder",
+      "Aurelia C. Kucera"
+    ]
+  },
+  {
     "id": "W3211485050",
     "title": "A Systematic review of instructor presence in instructional videos: Effects on learning and affect",
     "year": 2021,
-    "cited_by_count": 88,
+    "cited_by_count": 90,
     "venue": "Computers and Education Open",
     "doi": "https://doi.org/10.1016/j.caeo.2021.100059",
     "is_oa": true,
@@ -122,24 +122,10 @@
     ]
   },
   {
-    "id": "W2589724482",
-    "title": "Measuring pedagogical agent persona and the influence of agent persona on learning",
-    "year": 2017,
-    "cited_by_count": 87,
-    "venue": "Computers & Education",
-    "doi": "https://doi.org/10.1016/j.compedu.2017.02.015",
-    "is_oa": false,
-    "authors": [
-      "Noah L. Schroeder",
-      "William Lee Romine",
-      "Scotty D. Craig"
-    ]
-  },
-  {
     "id": "W2161406088",
     "title": "Efficacy beliefs, job satisfaction, stress and their influence on the occupational commitment of English-medium content teachers in the Dominican Republic",
     "year": 2013,
-    "cited_by_count": 86,
+    "cited_by_count": 87,
     "venue": "Educational Psychology",
     "doi": "https://doi.org/10.1080/01443410.2013.814193",
     "is_oa": false,
@@ -150,10 +136,24 @@
     ]
   },
   {
+    "id": "W2589724482",
+    "title": "Measuring pedagogical agent persona and the influence of agent persona on learning",
+    "year": 2017,
+    "cited_by_count": 85,
+    "venue": "Computers & Education",
+    "doi": "https://doi.org/10.1016/j.compedu.2017.02.015",
+    "is_oa": false,
+    "authors": [
+      "Noah L. Schroeder",
+      "William Lee Romine",
+      "Scotty D. Craig"
+    ]
+  },
+  {
     "id": "W4412120312",
     "title": "From Generative AI to Extended Reality: Multidisciplinary Perspectives on the Challenges, Opportunities, and Future of Educational Computing",
     "year": 2025,
-    "cited_by_count": 73,
+    "cited_by_count": 79,
     "venue": "Journal of Educational Computing Research",
     "doi": "https://doi.org/10.1177/07356331251359964",
     "is_oa": true,
@@ -163,6 +163,22 @@
       "Richard E. Mayer",
       "Νικόλαος Πέλλας",
       "Oscar Karnalim"
+    ]
+  },
+  {
+    "id": "W3080112302",
+    "title": "Using Machine Learning to Train a Wearable Device for Measuring Students’ Cognitive Load during Problem-Solving Activities Based on Electrodermal Activity, Body Temperature, and Heart Rate: Development of a Cognitive Load Tracker for Both Personal and Classroom Use",
+    "year": 2020,
+    "cited_by_count": 70,
+    "venue": "Sensors",
+    "doi": "https://doi.org/10.3390/s20174833",
+    "is_oa": true,
+    "authors": [
+      "William Lee Romine",
+      "Noah L. Schroeder",
+      "Josephine Graft",
+      "Fan Yang",
+      "Reza Sadeghi"
     ]
   },
   {
@@ -179,22 +195,6 @@
       "Steffi Heidig",
       "Günter Daniel Rey",
       "Sascha Schneider"
-    ]
-  },
-  {
-    "id": "W3080112302",
-    "title": "Using Machine Learning to Train a Wearable Device for Measuring Students’ Cognitive Load during Problem-Solving Activities Based on Electrodermal Activity, Body Temperature, and Heart Rate: Development of a Cognitive Load Tracker for Both Personal and Classroom Use",
-    "year": 2020,
-    "cited_by_count": 66,
-    "venue": "Sensors",
-    "doi": "https://doi.org/10.3390/s20174833",
-    "is_oa": true,
-    "authors": [
-      "William Lee Romine",
-      "Noah L. Schroeder",
-      "Josephine Graft",
-      "Fan Yang",
-      "Reza Sadeghi"
     ]
   },
   {
@@ -271,7 +271,7 @@
     "id": "W4402544340",
     "title": "Pedagogical agent design for K-12 education: A systematic review",
     "year": 2024,
-    "cited_by_count": 47,
+    "cited_by_count": 48,
     "venue": "Computers & Education",
     "doi": "https://doi.org/10.1016/j.compedu.2024.105165",
     "is_oa": true,
@@ -287,7 +287,7 @@
     "id": "W4403439632",
     "title": "Large language models for whole-learner support: opportunities and challenges",
     "year": 2024,
-    "cited_by_count": 45,
+    "cited_by_count": 46,
     "venue": "Frontiers in Artificial Intelligence",
     "doi": "https://doi.org/10.3389/frai.2024.1460364",
     "is_oa": true,
@@ -315,26 +315,10 @@
     ]
   },
   {
-    "id": "W2827355147",
-    "title": "The influence of learners' perceptions of virtual humans on learning transfer",
-    "year": 2018,
-    "cited_by_count": 44,
-    "venue": "Computers & Education",
-    "doi": "https://doi.org/10.1016/j.compedu.2018.07.005",
-    "is_oa": true,
-    "authors": [
-      "Noah L. Schroeder",
-      "Fan Yang",
-      "Tanvi Banerjee",
-      "William Lee Romine",
-      "Scotty D. Craig"
-    ]
-  },
-  {
     "id": "W4403377683",
     "title": "Designing and Learning With Pedagogical Agents: An Umbrella Review",
     "year": 2024,
-    "cited_by_count": 43,
+    "cited_by_count": 44,
     "venue": "Journal of Educational Computing Research",
     "doi": "https://doi.org/10.1177/07356331241288476",
     "is_oa": true,
@@ -345,10 +329,26 @@
     ]
   },
   {
+    "id": "W2827355147",
+    "title": "The influence of learners' perceptions of virtual humans on learning transfer",
+    "year": 2018,
+    "cited_by_count": 44,
+    "venue": "Computers & Education",
+    "doi": "https://doi.org/10.1016/j.compedu.2018.07.005",
+    "is_oa": false,
+    "authors": [
+      "Noah L. Schroeder",
+      "Fan Yang",
+      "Tanvi Banerjee",
+      "William Lee Romine",
+      "Scotty D. Craig"
+    ]
+  },
+  {
     "id": "W3092141661",
     "title": "Trust influences perceptions of virtual humans, but not necessarily learning",
     "year": 2020,
-    "cited_by_count": 40,
+    "cited_by_count": 41,
     "venue": "Computers & Education",
     "doi": "https://doi.org/10.1016/j.compedu.2020.104039",
     "is_oa": false,
@@ -387,10 +387,23 @@
     ]
   },
   {
+    "id": "W4308099535",
+    "title": "Pedagogical Agents",
+    "year": 2022,
+    "cited_by_count": 34,
+    "venue": "ACM eBooks",
+    "doi": "https://doi.org/10.1145/3563659.3563669",
+    "is_oa": false,
+    "authors": [
+      "H. Chad Lane",
+      "Noah L. Schroeder"
+    ]
+  },
+  {
     "id": "W4382985383",
     "title": "Twenty-five Years of Learning with Pedagogical Agents: History, Barriers, and Opportunities",
     "year": 2023,
-    "cited_by_count": 33,
+    "cited_by_count": 34,
     "venue": "TechTrends",
     "doi": "https://doi.org/10.1007/s11528-023-00869-3",
     "is_oa": false,
@@ -402,23 +415,10 @@
     ]
   },
   {
-    "id": "W4308099535",
-    "title": "Pedagogical Agents",
-    "year": 2022,
-    "cited_by_count": 32,
-    "venue": "ACM eBooks",
-    "doi": "https://doi.org/10.1145/3563659.3563669",
-    "is_oa": false,
-    "authors": [
-      "H. Chad Lane",
-      "Noah L. Schroeder"
-    ]
-  },
-  {
     "id": "W4386160905",
     "title": "A meta-analysis on learning from 360° video",
     "year": 2023,
-    "cited_by_count": 32,
+    "cited_by_count": 33,
     "venue": "Computers & Education",
     "doi": "https://doi.org/10.1016/j.compedu.2023.104901",
     "is_oa": false,
@@ -484,19 +484,6 @@
     ]
   },
   {
-    "id": "W2954222771",
-    "title": "Design Principles for Virtual Humans in Educational Technology Environments",
-    "year": 2018,
-    "cited_by_count": 24,
-    "venue": "Routledge eBooks",
-    "doi": "https://doi.org/10.4324/9781315109503-11",
-    "is_oa": false,
-    "authors": [
-      "Scotty D. Craig",
-      "Noah L. Schroeder"
-    ]
-  },
-  {
     "id": "W2992898335",
     "title": "A Case for the use of Pedagogical Agents in Online Learning Environments",
     "year": 2013,
@@ -507,6 +494,34 @@
     "authors": [
       "Noah L. Schroeder",
       "Olusola Adesope"
+    ]
+  },
+  {
+    "id": "W4406745129",
+    "title": "AI-assisted data extraction for systematic reviews in education",
+    "year": 2026,
+    "cited_by_count": 23,
+    "venue": "Educational Technology Research and Development",
+    "doi": "https://doi.org/10.1007/s11423-026-10710-2",
+    "is_oa": true,
+    "authors": [
+      "Noah L. Schroeder",
+      "Chris Davis Jaldi",
+      "Shan Zhang",
+      "Kweku Yamoah"
+    ]
+  },
+  {
+    "id": "W2954222771",
+    "title": "Design Principles for Virtual Humans in Educational Technology Environments",
+    "year": 2018,
+    "cited_by_count": 23,
+    "venue": "Routledge eBooks",
+    "doi": "https://doi.org/10.4324/9781315109503-11",
+    "is_oa": false,
+    "authors": [
+      "Scotty D. Craig",
+      "Noah L. Schroeder"
     ]
   },
   {
@@ -522,21 +537,6 @@
       "Gary E. Gladding",
       "Brianne Gutmann",
       "Timothy J. Stelzer"
-    ]
-  },
-  {
-    "id": "W4406745129",
-    "title": "AI-assisted data extraction for systematic reviews in education",
-    "year": 2026,
-    "cited_by_count": 21,
-    "venue": "Educational Technology Research and Development",
-    "doi": "https://doi.org/10.1007/s11423-026-10710-2",
-    "is_oa": true,
-    "authors": [
-      "Noah L. Schroeder",
-      "Chris Davis Jaldi",
-      "Shan Zhang",
-      "Kweku Yamoah"
     ]
   },
   {
@@ -584,7 +584,7 @@
     "id": "W4412594062",
     "title": "Do Pedagogical Agents Enhance Student Motivation? Unraveling the Evidence Through Meta-Analysis",
     "year": 2025,
-    "cited_by_count": 17,
+    "cited_by_count": 18,
     "venue": "Educational Psychology Review",
     "doi": "https://doi.org/10.1007/s10648-025-10050-2",
     "is_oa": true,
@@ -600,7 +600,7 @@
     "id": "W2952923627",
     "title": "Learner Control Aids Learning from Instructional Videos with a Virtual Human",
     "year": 2019,
-    "cited_by_count": 16,
+    "cited_by_count": 17,
     "venue": "Technology Knowledge and Learning",
     "doi": "https://doi.org/10.1007/s10758-019-09417-6",
     "is_oa": false,
@@ -608,6 +608,22 @@
       "Noah L. Schroeder",
       "Joshua Chin",
       "Scotty D. Craig"
+    ]
+  },
+  {
+    "id": "W4416187045",
+    "title": "Measuring persistence and academic resilience of K−12 students: systematic review and operational definitions",
+    "year": 2025,
+    "cited_by_count": 13,
+    "venue": "Frontiers in Education",
+    "doi": "https://doi.org/10.3389/feduc.2025.1673500",
+    "is_oa": true,
+    "authors": [
+      "Jesse R. Sparks",
+      "Blair A. Lehman",
+      "Jessica R. Gladstone",
+      "Shan Zhang",
+      "Noah L. Schroeder"
     ]
   },
   {
@@ -671,22 +687,6 @@
     ]
   },
   {
-    "id": "W4416187045",
-    "title": "Measuring persistence and academic resilience of K−12 students: systematic review and operational definitions",
-    "year": 2025,
-    "cited_by_count": 10,
-    "venue": "Frontiers in Education",
-    "doi": "https://doi.org/10.3389/feduc.2025.1673500",
-    "is_oa": true,
-    "authors": [
-      "Jesse R. Sparks",
-      "Blair A. Lehman",
-      "Jessica R. Gladstone",
-      "Shan Zhang",
-      "Noah L. Schroeder"
-    ]
-  },
-  {
     "id": "W2320539257",
     "title": "A Preliminary Investigation of the Influences of Refutation Text and Instructional Design",
     "year": 2016,
@@ -709,19 +709,6 @@
     "authors": [
       "Bethany L. Hersman",
       "Noah L. Schroeder"
-    ]
-  },
-  {
-    "id": "W2581989199",
-    "title": "The Effect of Pacing on Learners’ Perceptions of Pedagogical Agents",
-    "year": 2017,
-    "cited_by_count": 8,
-    "venue": "Journal of Educational Computing Research",
-    "doi": "https://doi.org/10.1177/0735633116689790",
-    "is_oa": false,
-    "authors": [
-      "Noah L. Schroeder",
-      "Scotty D. Craig"
     ]
   },
   {
@@ -752,6 +739,19 @@
       "Chris Davis Jaldi",
       "Noah L. Schroeder",
       "Jessica R. Gladstone"
+    ]
+  },
+  {
+    "id": "W2581989199",
+    "title": "The Effect of Pacing on Learners’ Perceptions of Pedagogical Agents",
+    "year": 2017,
+    "cited_by_count": 8,
+    "venue": "Journal of Educational Computing Research",
+    "doi": "https://doi.org/10.1177/0735633116689790",
+    "is_oa": false,
+    "authors": [
+      "Noah L. Schroeder",
+      "Scotty D. Craig"
     ]
   },
   {
@@ -920,7 +920,7 @@
     "cited_by_count": 4,
     "venue": "Lecture notes in computer science",
     "doi": "https://doi.org/10.1007/978-3-030-68790-8_8",
-    "is_oa": true,
+    "is_oa": false,
     "authors": [
       "William Lee Romine",
       "Noah L. Schroeder",
@@ -986,6 +986,22 @@
     ]
   },
   {
+    "id": "W4413072565",
+    "title": "How Virtual Agents Can Shape Human-Human Collaboration: A Systematic Review",
+    "year": 2025,
+    "cited_by_count": 3,
+    "venue": "Lecture notes in computer science",
+    "doi": "https://doi.org/10.1007/978-3-031-98420-4_33",
+    "is_oa": false,
+    "authors": [
+      "Toni V. Earle-Randell",
+      "Shan Zhang",
+      "Noah L. Schroeder",
+      "Kristy Elizabeth Boyer",
+      "Emmanuel Dorley"
+    ]
+  },
+  {
     "id": "W4416823136",
     "title": "Virtual Characters Help K–12 Students Learn and Improve Motivation: A Meta-Analysis",
     "year": 2025,
@@ -1018,24 +1034,8 @@
     ]
   },
   {
-    "id": "W4413072565",
-    "title": "How Virtual Agents Can Shape Human-Human Collaboration: A Systematic Review",
-    "year": 2025,
-    "cited_by_count": 2,
-    "venue": "Lecture notes in computer science",
-    "doi": "https://doi.org/10.1007/978-3-031-98420-4_33",
-    "is_oa": false,
-    "authors": [
-      "Toni V. Earle-Randell",
-      "Shan Zhang",
-      "Noah L. Schroeder",
-      "Kristy Elizabeth Boyer",
-      "Emmanuel Dorley"
-    ]
-  },
-  {
     "id": "W2504666590",
-    "title": "Do 3D Pedagogical Agents Help Students Learn Science?",
+    "title": "Do 3D Pedagogical Agents Help Students Learn Science? A Systematic Review",
     "year": 2013,
     "cited_by_count": 2,
     "venue": "Advances in early childhood and K-12 education",
@@ -1095,6 +1095,36 @@
     ]
   },
   {
+    "id": "W7147306120",
+    "title": "Interactive Evidence Maps for Visualizing and Understanding Systematic Reviews",
+    "year": 2026,
+    "cited_by_count": 1,
+    "venue": "arXiv (Cornell University)",
+    "doi": "https://doi.org/10.48550/arxiv.2603.28802",
+    "is_oa": true,
+    "authors": [
+      "Aditi Mallavarapu",
+      "Rohan Khandare",
+      "Mokshagna Kadiyala",
+      "Neelesh Yaddanapudi",
+      "Noah L. Schroeder"
+    ]
+  },
+  {
+    "id": "W2221572996",
+    "title": "Pedagogical Agents and Learning: Are They Worth the Cost?",
+    "year": 2011,
+    "cited_by_count": 1,
+    "venue": "E-Learn: World Conference on E-Learning in Corporate, Government, Healthcare, and Higher Education",
+    "doi": null,
+    "is_oa": false,
+    "authors": [
+      "Noah L. Schroeder",
+      "Rachel Barouch Gilbert",
+      "Olusola Adesope"
+    ]
+  },
+  {
     "id": "W2488064600",
     "title": "Concept Maps as Tools for Learning Scientific Language",
     "year": 2012,
@@ -1120,20 +1150,6 @@
       "Alexandrea Oliver",
       "Kenneth Deffet",
       "James Morgan"
-    ]
-  },
-  {
-    "id": "W2221572996",
-    "title": "Pedagogical Agents and Learning: Are They Worth the Cost?",
-    "year": 2011,
-    "cited_by_count": 1,
-    "venue": "E-Learn: World Conference on E-Learning in Corporate, Government, Healthcare, and Higher Education",
-    "doi": null,
-    "is_oa": false,
-    "authors": [
-      "Noah L. Schroeder",
-      "Rachel Barouch Gilbert",
-      "Olusola Adesope"
     ]
   },
   {
@@ -1363,22 +1379,6 @@
     "authors": [
       "William Lee Romine",
       "Tanvi Banerjee",
-      "Noah L. Schroeder"
-    ]
-  },
-  {
-    "id": "W7147306120",
-    "title": "Interactive Evidence Maps for Visualizing and Understanding Systematic Reviews",
-    "year": 2026,
-    "cited_by_count": 0,
-    "venue": "arXiv (Cornell University)",
-    "doi": "https://doi.org/10.48550/arxiv.2603.28802",
-    "is_oa": true,
-    "authors": [
-      "Aditi Mallavarapu",
-      "Rohan Khandare",
-      "Mokshagna Kadiyala",
-      "Neelesh Yaddanapudi",
       "Noah L. Schroeder"
     ]
   },

@@ -5,9 +5,9 @@
   "summary_stats": {
     "h_index": 31,
     "i10_index": 49,
-    "cited_by_count": 3128,
+    "cited_by_count": 3187,
     "works_count": 106,
-    "2yr_mean_citedness": 13.15625
+    "2yr_mean_citedness": 13.6875
   },
   "topics": [
     {
@@ -28,8 +28,8 @@
     },
     {
       "name": "Innovative Teaching and Learning Methods",
-      "count": 17
+      "count": 18
     }
   ],
-  "last_updated": "2026-11-09"
+  "last_updated": "2026-11-16"
 }
