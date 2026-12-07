@@ -3,33 +3,33 @@
   "name": "Noah L. Schroeder",
   "institution": "University of Florida",
   "summary_stats": {
-    "h_index": 31,
-    "i10_index": 49,
-    "cited_by_count": 3187,
-    "works_count": 106,
-    "2yr_mean_citedness": 13.6875
+    "h_index": 34,
+    "i10_index": 52,
+    "cited_by_count": 3720,
+    "works_count": 107,
+    "2yr_mean_citedness": 10.333333333333334
   },
   "topics": [
     {
       "name": "Intelligent Tutoring Systems and Adaptive Learning",
-      "count": 50
+      "count": 51
     },
     {
       "name": "Visual and Cognitive Learning Processes",
       "count": 48
     },
     {
-      "name": "Social Robot Interaction and HRI",
-      "count": 21
-    },
-    {
       "name": "Online and Blended Learning",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Innovative Teaching and Learning Methods",
-      "count": 18
+      "count": 19
+    },
+    {
+      "name": "Social Robot Interaction and HRI",
+      "count": 19
     }
   ],
-  "last_updated": "2026-11-16"
+  "last_updated": "2026-12-07"
 }
