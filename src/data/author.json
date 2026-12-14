@@ -4,8 +4,8 @@
   "institution": "University of Florida",
   "summary_stats": {
     "h_index": 34,
-    "i10_index": 52,
-    "cited_by_count": 3720,
+    "i10_index": 53,
+    "cited_by_count": 3784,
     "works_count": 107,
     "2yr_mean_citedness": 10.333333333333334
   },
@@ -31,5 +31,5 @@
       "count": 19
     }
   ],
-  "last_updated": "2026-12-07"
+  "last_updated": "2026-12-14"
 }
