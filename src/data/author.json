@@ -5,8 +5,8 @@
   "summary_stats": {
     "h_index": 34,
     "i10_index": 53,
-    "cited_by_count": 3893,
-    "works_count": 107,
+    "cited_by_count": 3930,
+    "works_count": 108,
     "2yr_mean_citedness": 10.466666666666667
   },
   "topics": [
@@ -31,5 +31,5 @@
       "count": 19
     }
   ],
-  "last_updated": "2026-12-21"
+  "last_updated": "2026-12-28"
 }

@@ -3,7 +3,7 @@
     "id": "W2603090530",
     "title": "Studying and Constructing Concept Maps: a Meta-Analysis",
     "year": 2017,
-    "cited_by_count": 412,
+    "cited_by_count": 418,
     "venue": "Educational Psychology Review",
     "doi": "https://doi.org/10.1007/s10648-017-9403-9",
     "is_oa": false,
@@ -18,7 +18,7 @@
     "id": "W2100242321",
     "title": "How Effective are Pedagogical Agents for Learning? A Meta-Analytic Review",
     "year": 2013,
-    "cited_by_count": 398,
+    "cited_by_count": 400,
     "venue": "Journal of Educational Computing Research",
     "doi": "https://doi.org/10.2190/ec.49.1.a",
     "is_oa": false,
@@ -32,7 +32,7 @@
     "id": "W2794691683",
     "title": "Spatial Contiguity and Spatial Split-Attention Effects in Multimedia Learning Environments: a Meta-Analysis",
     "year": 2018,
-    "cited_by_count": 256,
+    "cited_by_count": 259,
     "venue": "Educational Psychology Review",
     "doi": "https://doi.org/10.1007/s10648-018-9435-9",
     "is_oa": false,
@@ -68,6 +68,20 @@
     ]
   },
   {
+    "id": "W4410379016",
+    "title": "Learning About AI: A Systematic Review of Reviews on AI Literacy",
+    "year": 2025,
+    "cited_by_count": 132,
+    "venue": "Journal of Educational Computing Research",
+    "doi": "https://doi.org/10.1177/07356331251342081",
+    "is_oa": true,
+    "authors": [
+      "Shan Zhang",
+      "Priyadharshini Ganapathy Prasad",
+      "Noah L. Schroeder"
+    ]
+  },
+  {
     "id": "W2986334266",
     "title": "How we trust, perceive, and learn from virtual humans: The influence of voice quality",
     "year": 2019,
@@ -82,24 +96,10 @@
     ]
   },
   {
-    "id": "W4410379016",
-    "title": "Learning About AI: A Systematic Review of Reviews on AI Literacy",
-    "year": 2025,
-    "cited_by_count": 129,
-    "venue": "Journal of Educational Computing Research",
-    "doi": "https://doi.org/10.1177/07356331251342081",
-    "is_oa": true,
-    "authors": [
-      "Shan Zhang",
-      "Priyadharshini Ganapathy Prasad",
-      "Noah L. Schroeder"
-    ]
-  },
-  {
     "id": "W4207047326",
     "title": "Refutation Text Facilitates Learning: a Meta-Analysis of Between-Subjects Experiments",
     "year": 2022,
-    "cited_by_count": 119,
+    "cited_by_count": 122,
     "venue": "Educational Psychology Review",
     "doi": "https://doi.org/10.1007/s10648-021-09656-z",
     "is_oa": true,
@@ -112,7 +112,7 @@
     "id": "W2161406088",
     "title": "Efficacy beliefs, job satisfaction, stress and their influence on the occupational commitment of English-medium content teachers in the Dominican Republic",
     "year": 2013,
-    "cited_by_count": 108,
+    "cited_by_count": 109,
     "venue": "Educational Psychology",
     "doi": "https://doi.org/10.1080/01443410.2013.814193",
     "is_oa": false,
@@ -139,7 +139,7 @@
     "id": "W4412120312",
     "title": "From Generative AI to Extended Reality: Multidisciplinary Perspectives on the Challenges, Opportunities, and Future of Educational Computing",
     "year": 2025,
-    "cited_by_count": 96,
+    "cited_by_count": 98,
     "venue": "Journal of Educational Computing Research",
     "doi": "https://doi.org/10.1177/07356331251359964",
     "is_oa": true,
@@ -169,7 +169,7 @@
     "id": "W4388440497",
     "title": "The instructor presence effect and its moderators in instructional video: A series of meta-analyses",
     "year": 2023,
-    "cited_by_count": 88,
+    "cited_by_count": 89,
     "venue": "Educational Research Review",
     "doi": "https://doi.org/10.1016/j.edurev.2023.100564",
     "is_oa": true,
@@ -214,7 +214,7 @@
     "id": "W2945435832",
     "title": "Do measures of cognitive load explain the spatial split-attention principle in multimedia learning environments? A systematic review.",
     "year": 2020,
-    "cited_by_count": 74,
+    "cited_by_count": 75,
     "venue": "Journal of Educational Psychology",
     "doi": "https://doi.org/10.1037/edu0000372",
     "is_oa": false,
@@ -227,7 +227,7 @@
     "id": "W2915641965",
     "title": "The validity and utility of activity logs as a measure of student engagement",
     "year": 2019,
-    "cited_by_count": 72,
+    "cited_by_count": 73,
     "venue": "International Conference on Learning Analytics and Knowledge (LAK)",
     "doi": "https://doi.org/10.1145/3303772.3303789",
     "is_oa": false,
@@ -256,7 +256,7 @@
     "id": "W4402544340",
     "title": "Pedagogical agent design for K-12 education: A systematic review",
     "year": 2024,
-    "cited_by_count": 61,
+    "cited_by_count": 63,
     "venue": "Computers & Education",
     "doi": "https://doi.org/10.1016/j.compedu.2024.105165",
     "is_oa": true,
@@ -272,7 +272,7 @@
     "id": "W4403439632",
     "title": "Large language models for whole-learner support: opportunities and challenges",
     "year": 2024,
-    "cited_by_count": 59,
+    "cited_by_count": 61,
     "venue": "Frontiers in Artificial Intelligence",
     "doi": "https://doi.org/10.3389/frai.2024.1460364",
     "is_oa": true,
@@ -288,7 +288,7 @@
     "id": "W4403377683",
     "title": "Designing and Learning With Pedagogical Agents: An Umbrella Review",
     "year": 2024,
-    "cited_by_count": 58,
+    "cited_by_count": 59,
     "venue": "Journal of Educational Computing Research",
     "doi": "https://doi.org/10.1177/07356331241288476",
     "is_oa": true,
@@ -296,6 +296,21 @@
       "Noah L. Schroeder",
       "R. O. Davis",
       "Eunbyul Yang"
+    ]
+  },
+  {
+    "id": "W4405893789",
+    "title": "Education in the era of Neurosymbolic AI",
+    "year": 2024,
+    "cited_by_count": 56,
+    "venue": "Journal of Web Semantics",
+    "doi": "https://doi.org/10.1016/j.websem.2024.100857",
+    "is_oa": true,
+    "authors": [
+      "Chris Davis Jaldi",
+      "Eleni Ilkou",
+      "Noah L. Schroeder",
+      "Cogan M. Shimizu"
     ]
   },
   {
@@ -311,21 +326,6 @@
       "Noah L. Schroeder",
       "Tanvi Banerjee",
       "Josephine Graft"
-    ]
-  },
-  {
-    "id": "W4405893789",
-    "title": "Education in the era of Neurosymbolic AI",
-    "year": 2024,
-    "cited_by_count": 55,
-    "venue": "Journal of Web Semantics",
-    "doi": "https://doi.org/10.1016/j.websem.2024.100857",
-    "is_oa": true,
-    "authors": [
-      "Chris Davis Jaldi",
-      "Eleni Ilkou",
-      "Noah L. Schroeder",
-      "Cogan Shimizu"
     ]
   },
   {
@@ -432,11 +432,24 @@
     "id": "W2767303595",
     "title": "The Influence of a Pedagogical Agent on Learners' Cognitive Load.",
     "year": 2017,
-    "cited_by_count": 40,
+    "cited_by_count": 41,
     "venue": "Educational Technology & Society",
     "doi": "https://doi.org/10.30191/ets.201710_20(4).0013",
     "is_oa": true,
     "authors": [
+      "Noah L. Schroeder"
+    ]
+  },
+  {
+    "id": "W4308099535",
+    "title": "Pedagogical Agents",
+    "year": 2022,
+    "cited_by_count": 39,
+    "venue": "ACM eBooks",
+    "doi": "https://doi.org/10.1145/3563659.3563669",
+    "is_oa": false,
+    "authors": [
+      "H. Chad Lane",
       "Noah L. Schroeder"
     ]
   },
@@ -454,19 +467,6 @@
       "Christina Johnson",
       "Phillip E. McClean",
       "Erika G. Offerdahl"
-    ]
-  },
-  {
-    "id": "W4308099535",
-    "title": "Pedagogical Agents",
-    "year": 2022,
-    "cited_by_count": 38,
-    "venue": "ACM eBooks",
-    "doi": "https://doi.org/10.1145/3563659.3563669",
-    "is_oa": false,
-    "authors": [
-      "H. Chad Lane",
-      "Noah L. Schroeder"
     ]
   },
   {
@@ -566,6 +566,22 @@
     ]
   },
   {
+    "id": "W4412594062",
+    "title": "Do Pedagogical Agents Enhance Student Motivation? Unraveling the Evidence Through Meta-Analysis",
+    "year": 2025,
+    "cited_by_count": 23,
+    "venue": "Educational Psychology Review",
+    "doi": "https://doi.org/10.1007/s10648-025-10050-2",
+    "is_oa": true,
+    "authors": [
+      "Jessica R. Gladstone",
+      "Noah L. Schroeder",
+      "Steffi Heidig",
+      "Shan Zhang",
+      "Chris Palaguachi"
+    ]
+  },
+  {
     "id": "W2065372290",
     "title": "Narrated animated solution videos in a mastery setting",
     "year": 2015,
@@ -581,19 +597,17 @@
     ]
   },
   {
-    "id": "W4412594062",
-    "title": "Do Pedagogical Agents Enhance Student Motivation? Unraveling the Evidence Through Meta-Analysis",
-    "year": 2025,
-    "cited_by_count": 22,
-    "venue": "Educational Psychology Review",
-    "doi": "https://doi.org/10.1007/s10648-025-10050-2",
+    "id": "W4388822154",
+    "title": "A scoping review of wrist-worn wearables in education",
+    "year": 2023,
+    "cited_by_count": 20,
+    "venue": "Computers and Education Open",
+    "doi": "https://doi.org/10.1016/j.caeo.2023.100154",
     "is_oa": true,
     "authors": [
-      "Jessica R. Gladstone",
       "Noah L. Schroeder",
-      "Steffi Heidig",
-      "Shan Zhang",
-      "Chris Palaguachi"
+      "William Lee Romine",
+      "S Kemp"
     ]
   },
   {
@@ -611,24 +625,10 @@
     ]
   },
   {
-    "id": "W4388822154",
-    "title": "A scoping review of wrist-worn wearables in education",
-    "year": 2023,
-    "cited_by_count": 19,
-    "venue": "Computers and Education Open",
-    "doi": "https://doi.org/10.1016/j.caeo.2023.100154",
-    "is_oa": true,
-    "authors": [
-      "Noah L. Schroeder",
-      "William Lee Romine",
-      "S Kemp"
-    ]
-  },
-  {
     "id": "W4416187045",
     "title": "Measuring persistence and academic resilience of K−12 students: systematic review and operational definitions",
     "year": 2025,
-    "cited_by_count": 16,
+    "cited_by_count": 17,
     "venue": "Frontiers in Education",
     "doi": "https://doi.org/10.3389/feduc.2025.1673500",
     "is_oa": true,
@@ -713,6 +713,19 @@
     ]
   },
   {
+    "id": "W2581989199",
+    "title": "The Effect of Pacing on Learners’ Perceptions of Pedagogical Agents",
+    "year": 2017,
+    "cited_by_count": 12,
+    "venue": "Journal of Educational Computing Research",
+    "doi": "https://doi.org/10.1177/0735633116689790",
+    "is_oa": false,
+    "authors": [
+      "Noah L. Schroeder",
+      "Scotty D. Craig"
+    ]
+  },
+  {
     "id": "W4401326716",
     "title": "Pedagogical agents in K-12 education: a scoping review",
     "year": 2024,
@@ -739,19 +752,6 @@
       "Noah L. Schroeder",
       "Erin K. Chiou",
       "Robert F. Siegle",
-      "Scotty D. Craig"
-    ]
-  },
-  {
-    "id": "W2581989199",
-    "title": "The Effect of Pacing on Learners’ Perceptions of Pedagogical Agents",
-    "year": 2017,
-    "cited_by_count": 11,
-    "venue": "Journal of Educational Computing Research",
-    "doi": "https://doi.org/10.1177/0735633116689790",
-    "is_oa": false,
-    "authors": [
-      "Noah L. Schroeder",
       "Scotty D. Craig"
     ]
   },
@@ -819,7 +819,7 @@
     "title": "Small, Private Language Models as Teammates for Educational Assessment Design",
     "year": 2026,
     "cited_by_count": 7,
-    "venue": "Lecture notes in computer science",
+    "venue": "Lecture Notes in Computer Science",
     "doi": "https://doi.org/10.1007/978-3-032-29755-6_15",
     "is_oa": true,
     "authors": [
@@ -827,7 +827,7 @@
       "Anmol Saini",
       "Shan Zhang",
       "Noah L. Schroeder",
-      "Cogan Shimizu"
+      "Cogan M. Shimizu"
     ]
   },
   {
@@ -844,6 +844,19 @@
       "Brooklynn Watts",
       "Noah L. Schroeder",
       "Tawsik Jawad"
+    ]
+  },
+  {
+    "id": "W4387774816",
+    "title": "Improving Online learning ecosystems with Science of Learning Best Practices",
+    "year": 2023,
+    "cited_by_count": 7,
+    "venue": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting",
+    "doi": "https://doi.org/10.1177/21695067231192447",
+    "is_oa": true,
+    "authors": [
+      "Scotty D. Craig",
+      "Noah L. Schroeder"
     ]
   },
   {
@@ -908,19 +921,6 @@
     ]
   },
   {
-    "id": "W4387774816",
-    "title": "Improving Online learning ecosystems with Science of Learning Best Practices",
-    "year": 2023,
-    "cited_by_count": 6,
-    "venue": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting",
-    "doi": "https://doi.org/10.1177/21695067231192447",
-    "is_oa": true,
-    "authors": [
-      "Scotty D. Craig",
-      "Noah L. Schroeder"
-    ]
-  },
-  {
     "id": "W4221098663",
     "title": "Inconsistent interactions between the seductive details effect and ego depletion in multimedia learning",
     "year": 2022,
@@ -951,7 +951,7 @@
     "title": "How Virtual Agents Can Shape Human-Human Collaboration: A Systematic Review",
     "year": 2025,
     "cited_by_count": 5,
-    "venue": "Lecture notes in computer science",
+    "venue": "Lecture Notes in Computer Science",
     "doi": "https://doi.org/10.1007/978-3-031-98420-4_33",
     "is_oa": false,
     "authors": [
@@ -1027,7 +1027,7 @@
     "title": "VETTING AI for Deeper Learning: Constraining LLMs to Encourage Student Inquiry",
     "year": 2025,
     "cited_by_count": 4,
-    "venue": "Communications in computer and information science",
+    "venue": "Communications in Computer and Information Science",
     "doi": "https://doi.org/10.1007/978-3-031-99264-3_33",
     "is_oa": false,
     "authors": [
@@ -1043,7 +1043,7 @@
     "title": "Longitudinal Classification of Mental Effort Using Electrodermal Activity, Heart Rate, and Skin Temperature Data from a Wearable Sensor",
     "year": 2021,
     "cited_by_count": 4,
-    "venue": "Lecture notes in computer science",
+    "venue": "Lecture Notes in Computer Science",
     "doi": "https://doi.org/10.1007/978-3-030-68790-8_8",
     "is_oa": false,
     "authors": [
@@ -1135,7 +1135,7 @@
     "authors": [
       "Shan Zhang",
       "Hongming Li",
-      "S.H. Lee",
+      "Seiyon Michelle Lee",
       "Ji-Eun Lee",
       "Noah L. Schroeder"
     ]
@@ -1211,6 +1211,20 @@
       "Chris Palaguachi",
       "Marcin Pitera",
       "Chris Davis Jaldi",
+      "Noah L. Schroeder"
+    ]
+  },
+  {
+    "id": "W4405488599",
+    "title": "Measuring Skin Temperature as an Indicator for Cognitive Flow Using a Wrist-worn Wearable",
+    "year": 2024,
+    "cited_by_count": 1,
+    "venue": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+    "doi": "https://doi.org/10.1109/embc53108.2024.10782532",
+    "is_oa": false,
+    "authors": [
+      "William Lee Romine",
+      "Tanvi Banerjee",
       "Noah L. Schroeder"
     ]
   },
@@ -1314,7 +1328,7 @@
   {
     "id": "W2398988011",
     "title": "Building Assessment and Evaluation Capacity of Engineering Educators Through ASSESS",
-    "year": 2020,
+    "year": 2014,
     "cited_by_count": 0,
     "venue": "ASEE Annual Conference & Exposition",
     "doi": "https://doi.org/10.18260/1-2--20132",
@@ -1416,20 +1430,6 @@
     ]
   },
   {
-    "id": "W4405488599",
-    "title": "Measuring Skin Temperature as an Indicator for Cognitive Flow Using a Wrist-worn Wearable",
-    "year": 2024,
-    "cited_by_count": 0,
-    "venue": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
-    "doi": "https://doi.org/10.1109/embc53108.2024.10782532",
-    "is_oa": false,
-    "authors": [
-      "William Lee Romine",
-      "Tanvi Banerjee",
-      "Noah L. Schroeder"
-    ]
-  },
-  {
     "id": "W7150747642",
     "title": "Project Managers Facilitate Interdisciplinary Collaboration in AI Research",
     "year": 2026,
@@ -1527,7 +1527,7 @@
     "title": "LLM-Based Multimodal Representations of Student Collaboration in Mathematics",
     "year": 2026,
     "cited_by_count": 0,
-    "venue": "Communications in computer and information science",
+    "venue": "Communications in Computer and Information Science",
     "doi": "https://doi.org/10.1007/978-3-032-44026-6_7",
     "is_oa": false,
     "authors": [
@@ -1552,6 +1552,22 @@
       "Bo Chen",
       "Aditya Chalasani",
       "Noah L. Schroeder"
+    ]
+  },
+  {
+    "id": "W7254186920",
+    "title": "The Use of Generative Artificial Intelligence in Undergraduate Computer Science Education: A Scoping Review",
+    "year": 2026,
+    "cited_by_count": 0,
+    "venue": "SSRN Electronic Journal",
+    "doi": "https://doi.org/10.2139/ssrn.7813120",
+    "is_oa": true,
+    "authors": [
+      "Caleb Schutz",
+      "Kweku Andoh Yamoah",
+      "Noah L. Schroeder",
+      "Neha Rani",
+      "Emmanuel Dorley"
     ]
   }
 ]
